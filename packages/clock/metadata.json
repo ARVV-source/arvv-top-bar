@@ -1,0 +1,15 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "arvv.topbar.clock",
+        "Name": "ARVV Clock",
+        "Name[es]": "ARVV Reloj",
+        "Description": "Date and time with a calendar",
+        "Description[es]": "Fecha y hora con calendario",
+        "Icon": "preferences-system-time",
+        "Category": "Date and Time",
+        "License": "GPL-3.0-or-later",
+        "Version": "0.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

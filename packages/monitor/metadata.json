@@ -1,0 +1,15 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "arvv.topbar.monitor",
+        "Name": "ARVV Monitor",
+        "Name[es]": "ARVV Monitor",
+        "Description": "Usage and temperature of the components",
+        "Description[es]": "Uso y temperatura de los componentes",
+        "Icon": "utilities-system-monitor",
+        "Category": "System Information",
+        "License": "GPL-3.0-or-later",
+        "Version": "0.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

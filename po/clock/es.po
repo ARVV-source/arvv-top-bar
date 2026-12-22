@@ -1,0 +1,52 @@
+# Spanish translation of ARVV Clock.
+# SPDX-License-Identifier: GPL-3.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_arvv.topbar.clock\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "Qt date format for the tooltip"
+msgid "dddd, MMMM d"
+msgstr "dddd d 'de' MMMM"
+
+msgctxt "Qt date format for the bar"
+msgid "ddd MMM d"
+msgstr "ddd d MMM"
+
+msgid "Previous month"
+msgstr "Mes anterior"
+
+msgid "Next month"
+msgstr "Mes siguiente"
+
+msgctxt "Monday, one letter"
+msgid "M"
+msgstr "L"
+
+msgctxt "Tuesday, one letter"
+msgid "T"
+msgstr "M"
+
+msgctxt "Wednesday, one letter"
+msgid "W"
+msgstr "M"
+
+msgctxt "Thursday, one letter"
+msgid "T"
+msgstr "J"
+
+msgctxt "Friday, one letter"
+msgid "F"
+msgstr "V"
+
+msgctxt "Saturday, one letter"
+msgid "S"
+msgstr "S"
+
+msgctxt "Sunday, one letter"
+msgid "S"
+msgstr "D"
