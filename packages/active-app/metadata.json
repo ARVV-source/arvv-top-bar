@@ -1,9 +1,9 @@
 {
     "KPackageStructure": "Plasma/Applet",
     "KPlugin": {
-        "Id": "arvv.topbar.activeapp",
-        "Name": "ARVV Active App",
-        "Name[es]": "ARVV App activa",
+        "Id": "terreverte.topbar.activeapp",
+        "Name": "Terreverte Active App",
+        "Name[es]": "Terreverte App activa",
         "Description": "Name of the app you are using",
         "Description[es]": "Nombre de la app que estás usando",
         "Icon": "preferences-system-windows",

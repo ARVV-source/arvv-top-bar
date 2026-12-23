@@ -1,9 +1,9 @@
 {
     "KPackageStructure": "Plasma/Applet",
     "KPlugin": {
-        "Id": "arvv.topbar.clock",
-        "Name": "ARVV Clock",
-        "Name[es]": "ARVV Reloj",
+        "Id": "terreverte.topbar.clock",
+        "Name": "Terreverte Clock",
+        "Name[es]": "Terreverte Reloj",
         "Description": "Date and time with a calendar",
         "Description[es]": "Fecha y hora con calendario",
         "Icon": "preferences-system-time",

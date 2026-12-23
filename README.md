@@ -1,4 +1,4 @@
-# ARVV Top Bar
+# Terreverte Top Bar
 
 A thin bar for KDE Plasma 6. It floats on the desktop and sticks to the top when a window touches it or is maximized. It is light and has no fixed theme: it uses the system colors.
 
@@ -13,7 +13,7 @@ The system tray and the panel that holds everything come from KDE.
     ./install.sh      # install, or update if you changed something
     ./uninstall.sh    # remove the bar and its packages
 
-To try one package without adding it to the bar: `plasmawindowed arvv.topbar.clock`
+To try one package without adding it to the bar: `plasmawindowed terreverte.topbar.clock`
 
 The interface is in English, with a Spanish translation. To add a language, copy `po/<package>/es.po` to `po/<package>/<code>.po` and translate it.
 
